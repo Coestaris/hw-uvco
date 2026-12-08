@@ -96,3 +96,7 @@ At first power-up, the oscillator core produced high-frequency, low-amplitude no
 The Rev2 oscillator uses a matched DMMT3904 transistor pair for exponential current control. An integrator generates a sawtooth ramp, and a comparator triggers the reset. A triangle shaper feeds the LM13700 sine shaper. The design accepts ±12 V and derives local reference rails.
 
 The ngspice bench includes frequency, sensitivity, and stability sweeps. The full oscillator-to-sine simulation sustained oscillation at all 37 control-voltage points tested.
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material and submodules retain their respective licenses.
